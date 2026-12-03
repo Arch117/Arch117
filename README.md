@@ -10,7 +10,7 @@
 
 ---
 
-## ⚡ TECH STACK
+## ⚡ TECH STACK 💻
 <div align="center">
 
 <table>

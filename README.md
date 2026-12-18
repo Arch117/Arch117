@@ -5,6 +5,9 @@
 ### `IT ALWAYS SEEMS IMPOSSIBLE UNTIL IT'S DONE.`
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Shrikhand&size=28&duration=2000&pause=500&color=0CECFF&background=4DFF4F00&center=true&vCenter=true&width=430&lines=Software+Development;Turning+Ideas+Into+Reality;Junior+Web+Developer;+Game+Developer;HTML+%7C+CSS+%7C+JavaScript" alt="Typing SVG" /></a>
 <br>
+<a  href="https://archimedes-digital-craft.base44.app">
+  <img src="https://img.shields.io/badge/My_Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=00FFFF" alt="My Portfolio" />
+</a>
 
 </div>
 

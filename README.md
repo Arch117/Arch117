@@ -45,6 +45,7 @@
 
 </div>
 
+<!-- Projects -->
 ## 🚀 FEATURED PROJECTS
 
 <table align="center">

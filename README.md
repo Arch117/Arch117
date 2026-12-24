@@ -1,3 +1,4 @@
+<!-- Introduction -->
 ## ⚡ Hello, I am:
 <div align="center">
   <img src="./neon_typing.svg" alt="Archimedes neon typing">
